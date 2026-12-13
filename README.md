@@ -9,6 +9,18 @@ opérer : c'est Postgres qui fait la recherche.
 
 ---
 
+## Aperçu
+
+![Réponse sourcée avec citations, panneau des sources ouvert](docs/screenshots/demo-discussion-ia.png)
+
+| Authentification | Import de documents |
+|---|---|
+| ![Connexion et création de compte](docs/screenshots/authentication.png) | ![Import de PDF par glisser-déposer](docs/screenshots/import-document.png) |
+
+![Studio d'intégration du widget avec aperçu en direct](docs/screenshots/integration-widget.png)
+
+---
+
 ## Comment ça marche
 
 ```
@@ -98,6 +110,8 @@ frontend/
   public/
     widget.js          widget de chat embarquable (vanilla JS, Shadow DOM)
     demo.html          page de test du widget
+docs/
+  screenshots/         captures d'écran utilisées dans ce README
 render.yaml            blueprint Render pour l'API
 start.bat              lance les deux serveurs en local (Windows)
 ```
